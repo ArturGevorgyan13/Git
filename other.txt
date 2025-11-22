@@ -1,0 +1,32 @@
+This file shows some useful git commands
+
+1. Configuration commands
+   git config --list - lists the current settings about username and useremail
+   git config --global user.name "user_name" - sets the username for all repositories
+   git config --global user.email "user_email" - sets the useremail for all repositories
+
+2. Creating local repository and connecting to remote one
+   git init - creates local repository in current directory
+   git add . - adds all files in current directory that are modified and untracked to the staging area
+   git commit -m "messeage" - commits changes with specified message from staging area
+   git remote add <remote_name> <url> - connects local repository to remote one
+   git remote -v - shows all remote repositories connecting with local one
+
+3. Commands for following the state of the project
+   git status - shows all changes unstaged and staged
+   git log - shows all commits
+   git diff <commit1> <commit2> - shows differences between commit1 and commit2
+
+4. Manipulating commands
+   git push <remote_name> <branch_name> - adds all commits in specified branch to the remote repository
+   git pull <remote_name> <branch_name> - pulls all commits from specified remote repository's specified branch 
+   git clone <url> - installs remote repository into current directory and creates local repository
+
+5. Branch commands
+   git branch - shows all local branches that repository has
+   git branch <branch_name> - creates branch with specified name
+   git checkout <branch_name> - switches from current branch to the specified one
+   git checkout -b <branch_name> - creates and automatically switches to the created branch
+   git merge <branch_name> - specified branch merges with current branch with merge commit in current branch
+   git rebase <branch_name> - current branch merges with specified one in linear way
+   git fetch <remote_name> <branch_name> - installs all commits from remote repository's branch, but doesn't merge
